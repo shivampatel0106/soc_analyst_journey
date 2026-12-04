@@ -1,4 +1,4 @@
-**All terminal commands used on DAY 01, with explanations. **
+All terminal commands used on DAY 01, with explanations.
 
 ifconfig: Displays network interfaces.
 
