@@ -1,5 +1,5 @@
 Part 1 notes
-Save these notes for your revision.
+
 Term and their meaning
 IP address	- Address used to identify a device on an IP network
 IPv4	- 32-bit IP addressing format
